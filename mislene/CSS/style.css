@@ -1,0 +1,138 @@
+.bg-menu{
+    background-color: #073b59;
+}
+.navbar-nav li a{
+    color: #fff !important;
+    border-bottom: 4px solid #073b59 !important;
+}
+
+.navbar-nav li a:hover{
+    color: #fff !important;
+    border-bottom: 4px solid #fe5000cc !important;
+}
+
+.navbar-nav li{
+    padding: 0 20px !important;
+}
+
+.dropdown-menu{
+    background-color: #073b59 !important;
+}
+
+.dropdown-menu li a:hover{
+    color: #ffffff ;
+    background-color: #fe5000cc;
+    border-radius: 10px;
+}
+.btn-unipam{
+    color: #ffffff !important;
+    background-color: #fe5000cc !important;
+}
+
+.btn-unipam:hover{
+    color: #ffffff !important;
+    background-color: #073b59 !important;
+    border: 1px solid #ffffff;
+}
+
+
+.espaçamento{
+    margin: 60px 0 !important;
+}
+
+ .bg-card{
+    background-color: #073b59 !important;
+    color: #fff !important;
+}
+
+
+
+.bottom-card{
+    color: #ffffff !important;
+    background-color: #073b59 !important;
+    border: 1px solid #ffffff !important;
+    
+}
+
+.bottom-card:hover{
+    color: #073b59 !important;
+    background-color: #ffffff !important;
+    border: 1px solid #073b59 !important;
+    border-radius: 10px;
+}
+
+.card-body{
+    font-size: 5rem !important;
+}
+
+.card-noticia{
+    width: 18rem;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.card-noticia:hover{
+    transform: translateY(-5px);
+}
+
+.bottom-noticia{
+    color: #ffffff !important;
+    background-color: #073b59 !important;
+    border: 1px solid #ffffff !important;
+    display: block !important;
+    width: fit-content !important;
+    margin: 0 auto !important;
+}
+
+
+.bottom-noticia:hover{
+    color: #073b59 !important;
+    background-color: #ffffff !important;
+    border: 1px solid #073b59 !important;
+    border-radius: 10px;
+    
+}
+
+.card-text{
+    font-size: medium;
+    text-align: center !important;
+}
+
+.rodape {
+    background-color: #073b59;
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.rodape p {
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.btn-topo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border: 2px solid white;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.btn-topo:hover {
+    background-color: white;
+    color: #073b59;
+}
+
+.news-section {
+    text-align: center;
+}
+
